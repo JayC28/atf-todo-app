@@ -79,7 +79,7 @@ Testing
 
 The application has undergone development testing covering authentication, list and task management, persistence and separation of user data.
 
-Production login and previously stored data have also been verified. Further team acceptance testing is underway.
+Production login and previously stored data have also been verified. Team acceptance testing has been completed. The application has undergone functional testing, including authentication, task and list management, data persistence and user-data isolation.
 
 Known Issues
 
